@@ -1,0 +1,6 @@
+{
+  "name": "SK Focus+",
+  "description": "Focus. Learn. Achieve. Modern all-in-one student productivity workspace with focus timers, timetable, task planner, and custom student modes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
